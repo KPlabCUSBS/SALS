@@ -32,17 +32,7 @@ A single-file, zero-build, browser-based studio for publication-grade Multiple S
 - **Live Column & Cell Inspector:** Hover over any column or residue to inspect position, PDB residue number, consensus, bits, 95% CI, secondary structure, and `mat3di` scores.
 - **Publication Export:** Export standalone **SVG** (Combined, Logo Only, or Alignment Only), high-resolution **300 DPI PNG**, or copy raw SVG markup to the clipboard with white or transparent backgrounds.
 
-## Getting Started
-
-No build tools, npm packages, or backend servers are required.
-
-1. Clone or download this repository:
-   ```bash
-   git clone https://github.com/your-username/saprot-alignment-logo-studio.git
-   ```
-2. Open `index.html` (or `SaProt Alignment and Logo Studio_v4.html`) in any modern web browser (Chrome, Firefox, Edge, Safari).
-
-> **Note:** An active internet connection is used to load Tailwind CSS, Google Fonts (`Inter` and `JetBrains Mono`), and to fetch structures by ID from RCSB PDB. All alignment parsing, DSSP calculation, logo math, and SVG/PNG rendering run 100% locally in your browser.
+**Note:** An active internet connection is used to load Tailwind CSS, Google Fonts (`Inter` and `JetBrains Mono`), and to fetch structures by ID from RCSB PDB. All alignment parsing, DSSP calculation, logo math, and SVG/PNG rendering run 100% locally in your browser.
 
 ## Controls & Shortcuts
 
